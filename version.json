@@ -1,1 +1,6 @@
-{"apkUrl": "https://github.com/Chinmoyhub/buskot/releases/latest/download/BusKot.apk", "notes": "BusKot 2.4: standard-size buttons, and Bus Registration is now a bottom tab next to Fare. Bus photo, condition and model year. Assamese and English. Fare is paid in the bus.", "version": "2.4", "versionCode": 14}
+{
+  "apkUrl": "https://github.com/Chinmoyhub/buskot/releases/latest/download/BusKot.apk",
+  "notes": "BusKot 2.5: Listen voice fixed in the app. Tap Listen and the bus time is spoken in Assamese or English. Simple design, Register tab next to Fare. Fare is paid in the bus.",
+  "version": "2.5",
+  "versionCode": 15
+}
