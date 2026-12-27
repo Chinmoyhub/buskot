@@ -28,7 +28,8 @@ More > Settings with the "Check for update" button.
   has not updated for a few minutes is marked "Last seen", never shown
   as live
 - **Notice and Help** sections
-- **Bus registration** — bus owners and drivers can register their bus
+- **Bus registration** — the Register tab at the bottom, next to Fare.
+  Bus owners and drivers can register their bus
   with full details: bus number, route, stops with times, departure
   times, fare and running days. They can also add a bus photo, the bus
   condition (good / average / old) and the model year — all optional.
@@ -65,4 +66,4 @@ bus. Location is sent only while the trip is on, and stops at End Trip.
 
 ## Version
 
-Current version: **2.3**
+Current version: **2.4**
