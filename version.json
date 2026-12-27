@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/Chinmoyhub/buskot/releases/latest/download/BusKot.apk",
-  "notes": "BusKot 2.5: Listen voice fixed in the app. Tap Listen and the bus time is spoken in Assamese or English. Simple design, Register tab next to Fare. Fare is paid in the bus.",
-  "version": "2.5",
-  "versionCode": 15
+  "notes": "BusKot 2.6: Simpler app. Simple design, Register tab next to Fare, bus photo and condition, auto driver link, Live GPS. Assamese and English. Fare is paid in the bus.",
+  "version": "2.6",
+  "versionCode": 16
 }

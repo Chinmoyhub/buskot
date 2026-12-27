@@ -4,9 +4,8 @@ BusKot is a simple bus timing app for Assam, made for the local and
 private buses people use every day in villages and towns.
 
 The app works in **Assamese and English**. You select your language in
-More > Settings, and the whole app shows in that language. A Listen
-button speaks the next bus time for people who cannot read, in the
-selected language, using the phone's own voice.
+More > Settings, and the whole app shows in that language. The next
+bus time and fare show in big, clear letters.
 
 ## Download
 
@@ -67,4 +66,4 @@ bus. Location is sent only while the trip is on, and stops at End Trip.
 
 ## Version
 
-Current version: **2.5**
+Current version: **2.6**
