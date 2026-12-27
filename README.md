@@ -22,7 +22,10 @@ update popup when one is available.
 - **Bus stands** — stands across Assam, with search
 - **Route list** — routes that have approved buses
 - **Fare** — the fare amount for the route and number of passengers
-- **Live** — bus position will show here when a driver starts a trip
+- **Live** — when an approved driver starts a trip, the bus position
+  shows here with last-update time and an Open in Maps link. A bus that
+  has not updated for a few minutes is marked "Last seen", never shown
+  as live
 - **Notice and Help** sections
 - **Bus registration** — bus owners and drivers can register their bus
   with full details: bus number, route, stops with times, departure
@@ -41,6 +44,13 @@ There is no online payment and no booking in the app. Passengers pay
 inside the bus. The app only shows the fare amount, and the fare is set
 by the bus driver or owner.
 
+## Live GPS for drivers
+
+Only approved buses can go live. The driver creates a Driver ID in the
+app (Live tab) and gives it to the Admin once; after the Admin links it
+to the bus, the driver taps Start Trip and passengers can see the bus.
+Location is sent only while the trip is on, and stops at End Trip.
+
 ## Version
 
-Current version: **2.0**
+Current version: **2.1**
