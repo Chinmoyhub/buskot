@@ -13,7 +13,8 @@ button speaks the next bus time for people who cannot read.
 (Android)
 
 After installing once, the app checks for a new version and shows an
-update popup when one is available.
+update popup when one is available. You can also check any time in
+More > Settings with the "Check for update" button.
 
 ## What is inside
 
@@ -29,7 +30,10 @@ update popup when one is available.
 - **Notice and Help** sections
 - **Bus registration** — bus owners and drivers can register their bus
   with full details: bus number, route, stops with times, departure
-  times, fare and running days
+  times, fare and running days. They can also add a bus photo, the bus
+  condition (good / average / old) and the model year — all optional.
+  After approval, passengers see the photo, condition and bus age on
+  the bus card. Photo and condition are owner-given info.
 
 ## How bus times get into the app
 
@@ -61,4 +65,4 @@ bus. Location is sent only while the trip is on, and stops at End Trip.
 
 ## Version
 
-Current version: **2.2**
+Current version: **2.3**
