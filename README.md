@@ -46,11 +46,19 @@ by the bus driver or owner.
 
 ## Live GPS for drivers
 
-Only approved buses can go live. The driver creates a Driver ID in the
-app (Live tab) and gives it to the Admin once; after the Admin links it
-to the bus, the driver taps Start Trip and passengers can see the bus.
-Location is sent only while the trip is on, and stops at End Trip.
+Only approved buses can go live, and only the linked driver phone can
+send the bus position. Linking is automatic in most cases:
+
+- **Auto link:** if the driver registers the bus from their own phone
+  and ticks "I will drive this bus", the phone is linked as the driver
+  by itself when the Admin approves the bus. No password, no sign-in.
+- **Backup code:** if the owner registered from another phone, the
+  Admin gives the driver a 6-digit code (valid 1 hour). The driver
+  selects the bus in the Live tab, enters the code, and is linked.
+
+After linking, the driver taps Start Trip and passengers can see the
+bus. Location is sent only while the trip is on, and stops at End Trip.
 
 ## Version
 
-Current version: **2.1**
+Current version: **2.2**
